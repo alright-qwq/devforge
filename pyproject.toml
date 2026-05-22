@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devforge"
+version = "0.1.0"
+description = "AI-powered development companion for solo developers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "DevForge"}]
+keywords = ["ai", "agent", "developer-tools", "cli", "code-review"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development",
+]
+
+dependencies = [
+    "click>=8.1",
+    "rich>=13.0",
+    "anthropic>=0.39.0",
+]
+
+[project.scripts]
+devforge = "devforge.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/devforge/devforge"
+Repository = "https://github.com/devforge/devforge"
+
+[tool.setuptools.packages.find]
+where = ["."]
